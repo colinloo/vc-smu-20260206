@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Group Coffee/Tea Order</h1>
+
+        <form id="order-form">
+            <div class="input-group">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Drink Type:</label>
+                <input type="radio" id="coffee" name="drink-type" value="Coffee" checked>
+                <label for="coffee">Coffee</label>
+                <input type="radio" id="tea" name="drink-type" value="Tea">
+                <label for="tea">Tea</label>
+            </div>
+
+            <div class="input-group">
+                <label for="details">Details (e.g., Latte with oat milk, Earl Grey, no sugar):</label>
+                <input type="text" id="details" placeholder="e.g., Black, 2 sugars; With milk">
+            </div>
+
+            <button type="submit">Add Order</button>
+        </form>
+
+        <div class="order-list-section">
+            <h2>Current Orders</h2>
+            <ul id="order-list">
+                <!-- Orders will be dynamically added here -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
